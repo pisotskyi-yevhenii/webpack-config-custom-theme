@@ -1,0 +1,19 @@
+// Test fonts build to dist. Path: ../fonts/ because all scss imported in main.scss
+@font-face {
+  font-family: 'Open Sans Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: url('../fonts/open-sans/OpenSans-Bold.woff2') format('woff2'),
+  url('../fonts/open-sans/OpenSans-Bold.woff') format('woff');
+}
+
+body {
+  font-family: 'Open Sans Bold', sans-serif;
+
+  // Test image build to dist. Path: ../img/ because all scss imported in main.scss
+  .test-img {
+    width: 300px;
+    height: 30px;
+    background: url('../img/test-img-build-to-dist.svg') no-repeat 70% 0;
+  }
+}

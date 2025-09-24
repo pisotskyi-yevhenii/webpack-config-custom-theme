@@ -1,0 +1,24 @@
+//=====================================================================================================================
+// External (3d-part) Libs, Extensions like: bootstrap ect.
+// !!! Import Only required components of Bootstrap (NOT whole library).
+@import "~bootstrap/scss/functions";
+@import "~bootstrap/scss/variables";
+@import "~bootstrap/scss/mixins";
+
+// This can be used to set custom bootstrap spacers
+// $spacers: (
+//   0: 0,
+//   1: 56px,
+//   2: 64px,
+//   3: 80px,
+//   4: 96px,
+//   5: 112px
+// );
+
+@import "~bootstrap/scss/bootstrap";
+@import "~slick-carousel/slick/slick.css";
+@import "~slick-carousel/slick/slick-theme.css";
+
+//=====================================================================================================================
+// Your custom components
+@import "test/test-fonts-image-build-to-dist";
